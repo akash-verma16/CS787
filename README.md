@@ -229,7 +229,7 @@ Where `<real-number>` ∈ **(-1, 1)** and is **never 0**.
 
 1) Clone the repository
 ```bash
-git clone https://github.com/unordinarysubstance/CS787
+git clone https://github.com/akash-verma16/CS787
 ```
 2) Install `uv`
 ```bash
@@ -289,7 +289,7 @@ This is for RELIANCE.NS, for e.g.
 
 1) Clone the repository
 ```bash
-git clone https://github.com/unordinarysubstance/CS787
+git clone https://github.com/akash-verma16/CS787
 ```
 2) Install `uv`
 ```bash
